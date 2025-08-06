@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class pattern1
+{
+    public static void main(String[] args)
+    {
+        Scanner input = new Scanner(System.in);
+        System.out.println ("Enter the tnumber of rows:");
+        int n = input.nextInt();
+        for(int i=1;i<=n;i++)
+        {
+            for(int j=1;j<=i;j++)
+            {
+                int a = (int)Math.pow(i,j);
+                System.out.print(a + " ");
+            }
+            System.out.print("\n");
+        }
+        input.close();
+    }
+}
